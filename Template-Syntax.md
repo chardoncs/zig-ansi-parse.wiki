@@ -20,8 +20,8 @@ ANSI tags are parsed into ANSI escape code with the format like `\x1b[...m`, suc
 
 | Tag | Description |
 |----|----|
-| <B> | Bold font |
-| <CYAN> | Cyan foreground |
+| \<B\> | Bold font |
+| \<CYAN\> | Cyan foreground |
 | </> | Reset |
 
 Multiple continuous ANSI tags or ANSI escape codes delimited with `;` can be combined into one with
