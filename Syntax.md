@@ -42,7 +42,7 @@ Behavioral tags look slightly different from the ANSI tags, as they begin with a
 
 Currently, there are three types of behavioral tags supported: `<!TAB>` (Tab), `<!LF>` (Line feed), and `<!CR>` (Carriage return).
 
-#### Repetition
+#### Repetitions
 
 Behavioral tags can be repeated using a suffix started with a star (`*`) and followed by a number of times, for example:
 
