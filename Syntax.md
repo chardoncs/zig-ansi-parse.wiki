@@ -34,7 +34,7 @@ the same delimiter, and numbers will be directly put into the target ANSI code:
 <FG;10;10;10>
 ```
 
-For the full list of the ANSI tags, see [here](https://github.com/chardoncs/zig-ansi-parse/wiki/List-of-Tag-Names#ansi-tags).
+For the full list of the ANSI tags, see [here](https://github.com/chardoncs/zig-ansi-parse/wiki/Full-List-of-Tags).
 
 ### Behavioral tags
 
