@@ -1,4 +1,4 @@
-A template may contain some special symbols (a.k.a. "tags") that can be parsed into ANSI escape codes.
+A format string may contain some special symbols (a.k.a. "tags") that can be parsed into ANSI escape codes.
 
 For example:
 
