@@ -44,7 +44,7 @@ Currently, there are three types of behavioral tags supported: `<!TAB>` (Tab), `
 
 #### Repetition
 
-Behavioral tags can be repeated using a suffix starting with a star (`*`), for example:
+Behavioral tags can be repeated using a suffix starting with a star (`*`) and following a number of times, for example:
 
 ```
 <!TAB*5>
