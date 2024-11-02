@@ -10,7 +10,33 @@ can be parsed into
 
 > I'm **bold** and $${\textbf{\color{blue}blue}}$$.
 
-## Tags
+## Tag types
+
+There are two types of tags: ANSI and behavioral.
+
+### ANSI tags
+
+ANSI tags are parsed into ANSI escape code with the format like `\x1b[...m`, such as:
+
+| Tag | Description |
+|----|----|
+| <B> | Bold font |
+| <CYAN> | Cyan foreground |
+| </> | Reset |
+
+Multiple continuous ANSI tags or ANSI escape codes delimited with `;` can be combined into one with
+the same delimiter:
+
+```
+<CYAN;B>
+<FG;10;10;10>
+```
+
+### Behavioral tags
+
+Currently, there are three types of behavioral tags supported: `<!TAB>` (Tab), `<!LF>` (Line feed), and `<!CR>` (Carriage return).
+
+## List of all ANSI tag names
 
 | Tag name | Code | Description |
 |--------|--------|--------|
