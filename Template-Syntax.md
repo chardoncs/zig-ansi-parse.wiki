@@ -16,7 +16,7 @@ There are two types of tags: ANSI and behavioral.
 
 ### ANSI tags
 
-ANSI tags are parsed into ANSI escape code with the format like `\x1b[...m`, such as:
+ANSI tags are parsed into ANSI escape codes with the format like `\x1b[...m`, such as:
 
 | Tag | Description |
 |----|----|
