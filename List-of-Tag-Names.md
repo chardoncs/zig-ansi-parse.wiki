@@ -1,4 +1,4 @@
-## ANSI tag names
+## ANSI tags
 
 | Tag name | Code | Description |
 |--------|--------|--------|
