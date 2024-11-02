@@ -106,7 +106,7 @@ means 5 tabs.
 | BRCYAN | 96 | Bright cyan |
 | BRWHITE | 97 | Bright white |
 | FG | 38 | Custom foreground color |
-| DEFAULT | 39 | Default foreground |
+| FGDEFAULT | 39 | Default foreground |
 
 ### Background
 
