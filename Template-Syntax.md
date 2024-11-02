@@ -1,5 +1,15 @@
 A template may contain some special symbols (a.k.a. "tags") that can be parsed into ANSI escape codes.
 
+For example:
+
+```
+I'm <B>bold</> and <BLUE;B>blue</>.
+```
+
+can be parsed into
+
+I'm **bold** and $${\textbf{\color{blue}blue}}$$.
+
 ## Tags
 
 | Tag name | Code | Description |
