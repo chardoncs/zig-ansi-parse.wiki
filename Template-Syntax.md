@@ -1,3 +1,7 @@
+A template may contain some special symbols (a.k.a. "tags") that can be parsed into ANSI escape codes.
+
+## Tags
+
 | Tag name | Code | Description |
 |--------|--------|--------|
 | / | 0 | Reset |
