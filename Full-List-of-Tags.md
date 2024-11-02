@@ -10,20 +10,20 @@
 | SBLINK | 5 | Slow blink |
 | RBLINK | 6 | Rapid blink |
 | INVERT | 7 | Swap foreground with background (limited support) |
-| CONCEAL | 8 | Conceal (limited support) |
+| CONCEAL, /REVEAL | 8 | Conceal (limited support) |
 | STRIKE | 9 | Strikethrough (limited support) |
 | FONT | 10 | Default font |
 | FONT1 ... FONT9 | 11...19 | Font 1 to 9 |
 | FRAKTUR | 20 | Fraktur font (very limited support) |
 | DBLU | 21 | Double underline |
-| NOB | 21 | Disable bold |
+| /B | 21 | Disable bold |
 | NORMAL | 22 | Normal intensity (disable bold & faint) |
-| NOI | 23 | Disable italic and blackletter |
-| NOU | 24 | Disable underlines |
-| NOBLINK | 25 | Disable blinking |
-| NOREV | 27 | Not reversed |
-| REVEAL | 28 | Disable conceal |
-| NOSTRIKE | 29 | Disable strikethroughs |
+| /I | 23 | Disable italic and blackletter |
+| /U | 24 | Disable underlines |
+| /BLINK | 25 | Disable blinking |
+| /REV | 27 | Not reversed |
+| REVEAL, /CONCEAL | 28 | Disable conceal |
+| /STRIKE | 29 | Disable strikethroughs |
 
 ### Foreground
 
@@ -78,13 +78,13 @@
 | FRAMED | 51 | |
 | ENCIRCLED | 52 | |
 | OVERLINED | 53 | |
-| NOFRAME | 54 | Disable frames and circles |
-| NOOVERLINE | 55 | Disable overlines |
+| /FRAMED | 54 | Disable frames and circles |
+| /OVERLINED | 55 | Disable overlines |
 | UCOLOR | 58 | Custom underline color |
 | UDEFAULT | 59 | Default underline color |
 | SUPER | 73 | Superscript |
 | SUB | 74 | Subscript |
-| NOS | 75 | Disable superscript and subscript |
+| /SUPER, /SUB | 75 | Disable superscript and subscript |
 
 ## Behavioral tags
 
