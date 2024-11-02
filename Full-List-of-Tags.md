@@ -2,7 +2,7 @@
 
 | Tag name | Code | Description |
 |--------|--------|--------|
-| / | 0 | Reset |
+| / (slash) | 0 | Reset |
 | B | 1 | Bold |
 | FAINT | 2 | Faint |
 | I | 3 | Italic |
