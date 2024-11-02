@@ -32,6 +32,8 @@ the same delimiter:
 <FG;10;10;10>
 ```
 
+For the full list of the ANSI tags, see [here](https://github.com/chardoncs/zig-ansi-parse/wiki/Template-Syntax#list-of-all-ansi-tag-names).
+
 ### Behavioral tags
 
 Behavioral tags look slightly different from the ANSI tags, as they begin with an exclamation mark (`!`) after the `<`.
