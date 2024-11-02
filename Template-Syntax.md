@@ -32,7 +32,7 @@ the same delimiter:
 <FG;10;10;10>
 ```
 
-For the full list of the ANSI tags, see [here](https://github.com/chardoncs/zig-ansi-parse/wiki/Template-Syntax#list-of-all-ansi-tag-names).
+For the full list of the ANSI tags, see [here](https://github.com/chardoncs/zig-ansi-parse/wiki/List-of-Tag-Names#ansi-tag-names).
 
 ### Behavioral tags
 
