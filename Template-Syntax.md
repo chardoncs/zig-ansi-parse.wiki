@@ -1,5 +1,5 @@
 | Tag name | Code | Description |
-|--------|--------|
+|--------|--------|--------|
 | / | 0 | Reset |
 | B | 1 | Bold |
 | FAINT | 2 | Faint |
@@ -34,7 +34,7 @@
 ### Foreground
 
 | Tag name | Code | Description |
-|--------|--------|
+|--------|--------|--------|
 | BLACK | 30 | Black |
 | RED | 31 | Red |
 | GREEN | 32 | Green |
@@ -57,7 +57,7 @@
 ### Background
 
 | Tag name | Code | Description |
-|--------|--------|
+|--------|--------|--------|
 | BGBLACK | 40 | Black |
 | BGRED | 41 | Red |
 | BGGREEN | 42 | Green |
@@ -79,6 +79,8 @@
 
 ### Other
 
+| Tag name | Code | Description |
+|--------|--------|--------|
 | FRAMED | 51 | |
 | ENCIRCLED | 52 | |
 | OVERLINED | 53 | |
