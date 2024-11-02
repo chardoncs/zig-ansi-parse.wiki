@@ -34,6 +34,8 @@ the same delimiter:
 
 ### Behavioral tags
 
+Behavioral tags look slightly different from the ANSI tags, as they are beginned with an exclamation mark (`!`) after the `<`.
+
 Currently, there are three types of behavioral tags supported: `<!TAB>` (Tab), `<!LF>` (Line feed), and `<!CR>` (Carriage return).
 
 ## List of all ANSI tag names
