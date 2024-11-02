@@ -65,15 +65,7 @@ means 5 tabs.
 | CONCEAL | 8 | Conceal (limited support) |
 | STRIKE | 9 | Strikethrough (limited support) |
 | FONT | 10 | Default font |
-| FONT1 | 11 | Font 1 |
-| FONT2 | 12 | Font 2 |
-| FONT3 | 13 | Font 3 |
-| FONT4 | 14 | Font 4 |
-| FONT5 | 15 | Font 5 |
-| FONT6 | 16 | Font 6 |
-| FONT7 | 17 | Font 7 |
-| FONT8 | 18 | Font 8 |
-| FONT9 | 19 | Font 9 |
+| FONT1 ... FONT9 | 11...19 | Font 1 to 9 |
 | FRAKTUR | 20 | Fraktur font (very limited support) |
 | DBLU | 21 | Double underline |
 | NOB | 21 | Disable bold |
