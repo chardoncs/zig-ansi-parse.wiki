@@ -8,7 +8,7 @@ I'm <B>bold</> and <BLUE;B>blue</>.
 
 can be parsed into
 
-I'm **bold** and $${\textbf{\color{blue}blue}}$$.
+> I'm **bold** and $${\textbf{\color{blue}blue}}$$.
 
 ## Tags
 
