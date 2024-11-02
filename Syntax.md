@@ -27,7 +27,7 @@ ANSI tags are parsed into ANSI escape codes under the format like `\x1b[...m`, s
 | `</>` | `\x1b[0m` | Reset |
 
 Multiple continuous ANSI tags or ANSI escape codes delimited with `;` can be combined into one with
-the same delimiter:
+the same delimiter, and numbers will be directly put into the ANSI code:
 
 ```
 <CYAN;B>
