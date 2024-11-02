@@ -18,11 +18,11 @@ There are two types of tags: ANSI and behavioral.
 
 ANSI tags are parsed into ANSI escape codes under the format like `\x1b[...m`, such as:
 
-| Tag | Description |
-|----|----|
-| \<B\> | Bold font |
-| \<CYAN\> | Cyan foreground |
-| </> | Reset |
+| Tag | Target code | Description |
+|----|----|----|
+| `<B>` | `\x1b[1m` | Bold font |
+| `<CYAN>` | `\x1b[36m` | Cyan foreground |
+| `</>` | `\x1b[0m` | Reset |
 
 Multiple continuous ANSI tags or ANSI escape codes delimited with `;` can be combined into one with
 the same delimiter:
