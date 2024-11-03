@@ -54,7 +54,7 @@ means 5 tabs.
 
 ## Tag escape
 
-If you do not want your `<` being treated as a start of a tag, you can use a backslash (`\`) to escape it. Also,
+If you do not want your `<` being treated as the start of a tag, you can use a backslash (`\`) to escape it. Also,
 there is no need to escape `>`:
 
 ```
