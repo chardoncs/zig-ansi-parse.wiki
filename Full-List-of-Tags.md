@@ -15,8 +15,8 @@
 | FONT | 10 | Default font |
 | FONT1 ... FONT9 | 11...19 | Font 1 to 9 |
 | FRAKTUR | 20 | Fraktur font (very limited support) |
-| DBLU | 21 | Double underline |
-| /B | 21 | Disable bold |
+| DBLU | 21 | Double underline ("disable bold" in some terminals) |
+| /B | 21 | Disable bold ("double underline" in some terminals) |
 | NORMAL | 22 | Normal intensity (disable bold & faint) |
 | /I | 23 | Disable italic and blackletter |
 | /U | 24 | Disable underlines |
