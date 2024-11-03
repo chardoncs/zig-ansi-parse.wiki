@@ -51,3 +51,12 @@ Behavioral tags can be repeated using a suffix started with a star (`*`) and fol
 ```
 
 means 5 tabs.
+
+## Tag escape
+
+If you do not want your `<` being treated as a start of a tag, you can use a backslash (`\`) to escape it. Also,
+there is no need to escape `>`:
+
+```
+\<not a tag!>
+```
