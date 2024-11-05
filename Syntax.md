@@ -38,7 +38,7 @@ For the full list of the ANSI tags, see [here](https://github.com/chardoncs/zig-
 
 ### Behavioral tags
 
-Behavioral tags look slightly different from the ANSI tags, as they begin with an exclamation mark (`!`) after the `<`.
+Behavioral tags look slightly different from the ANSI tags, as they begin with an exclamation mark (`!`) after the left angle bracket (`<`).
 
 Currently, there are three types of behavioral tags supported: `<!TAB>` (Tab), `<!LF>` (Line feed), and `<!CR>` (Carriage return).
 
